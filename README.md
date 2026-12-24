@@ -2,7 +2,7 @@
 
 Static product site and documentation wiki for CoreStructuresX 2026.1.1.
 
-Public site: <https://icewolf23x.github.io/CoreStructuresX-website/>
+Public site: <https://wiki-corestructuresx.icewolf23x.dev/>
 
 Primary download: <https://modrinth.com/plugin/corestructuresx>
 
@@ -21,7 +21,7 @@ Product copy and article prose are maintained outside the page shells. Binary sc
 
 ## Main files
 
-- `assets/js/data/site-config.js` — public product identity, links, theme, logo and optional website release source.
+- `assets/js/data/site-config.js` — public product identity, links, theme, logo and Modrinth project settings.
 - `assets/js/data/landing-content.js` — landing-page copy and section data.
 - `assets/js/data/docs-content.js` — article catalog, navigation, config mounts and body paths.
 - `assets/content/docs/` — independently editable article HTML fragments.
@@ -37,6 +37,9 @@ From this repository root, with the sibling plugin checkout available at `../plu
 node tools/sync-plugin-configs.mjs ../plugin .
 node tools/build-config-bundle.mjs .
 node tools/build-docs-bundle.mjs .
+node tools/build-page-meta.mjs .
+node tools/build-privacy-page.mjs .
+node tools/build-sitemap.mjs .
 ```
 
 The sync copies only these LF-normalized logical text sources:
@@ -61,6 +64,8 @@ Serve the repository root with a static HTTP server, then open `index.html`. The
 
 Use the project-provided Node tests and bundle checks after changing source content. Generated files are outputs; edit the data catalog, article fragments or synchronized snapshots instead.
 
-## Privacy and sitemap
+## Public pages and search indexing
 
-See [Privacy and crawl-discovery maintenance](docs/PRIVACY_AND_SEO.md) for editable notice content, controller/contact, canonical page inventory and required generation checks.
+The homepage, feature guides, wiki articles, privacy notice and release catalog have individual URLs and initial HTML. The sitemap builder regenerates the directory indexes and lists canonical pages only. Keep the generated HTML alongside the data files for branch-based Pages.
+
+The [release catalog](https://wiki-corestructuresx.icewolf23x.dev/releases/) reads public Modrinth metadata. Each download opens the version on Modrinth. An unavailable or empty response keeps the last valid catalog. See [SETUP.md](SETUP.md) for snapshot refreshes, the privacy notice and verification.

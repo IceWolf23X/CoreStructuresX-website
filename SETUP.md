@@ -16,9 +16,12 @@ Run from the website root:
 node tools/sync-plugin-configs.mjs ../plugin .
 node tools/build-config-bundle.mjs .
 node tools/build-docs-bundle.mjs .
+node tools/build-page-meta.mjs .
+node tools/build-privacy-page.mjs .
+node tools/build-sitemap.mjs .
 ```
 
-The first command accepts the plugin checkout path followed by the website path. The two build commands compile the exact local snapshots and article fragments into browser bundles.
+The first command accepts the plugin checkout path followed by the website path. The build commands compile the local snapshots and articles, render public pages and update crawler files.
 
 ## Preview
 
@@ -29,7 +32,7 @@ Serve this directory over HTTP and open `index.html`. Verify at minimum:
 - all five Paper configuration pages display a snapshot;
 - only CoreStructuresX Paper categories and product copy appear;
 - each legacy page preserves its old section bookmark through the redirect map;
-- the Modrinth download link resolves to `https://modrinth.com/plugin/corestructuresx`.
+- each version points to its own page under `https://modrinth.com/plugin/corestructuresx/version/`.
 
 ## Hero image and future gallery
 
@@ -51,8 +54,29 @@ Never place credentials in:
 
 Edit landing copy in `assets/js/data/landing-content.js`. Add or reorder articles in `assets/js/data/docs-content.js`; each article body must live at `assets/content/docs/<article-id>.html`. Article ids allow lowercase letters, digits, hyphens and path separators. Configuration ids may preserve YAML filenames and underscores.
 
-After an article edit, rebuild the documentation bundle. After an allowlisted plugin default changes, rerun all three preparation commands.
+After an article edit, rebuild the documentation bundle. After an allowlisted plugin default changes, rerun the preparation commands.
 
-## Privacy and sitemap
+## Downloads and releases
 
-See [Privacy and crawl-discovery maintenance](docs/PRIVACY_AND_SEO.md) for editable notice content, controller/contact, canonical page inventory and required generation checks.
+The public Modrinth API requires no key. The browser reuses a valid catalog for 15 minutes. A failed or empty refresh keeps the last valid data. Without a local cache the page starts from the bundled snapshot.
+
+The daily release workflow updates the snapshot and static release page together. To refresh them manually, run both commands from the website root.
+
+```powershell
+node tools/build-releases.mjs .
+node tools/build-sitemap.mjs .
+```
+
+## Privacy and search indexing
+
+Edit `assets/content/privacy.json` for the controller, providers and storage notice. Update `assets/content/seo.json` for the homepage and reference metadata. The catalog in `assets/js/data/docs-content.js` supplies article names, summaries and stable routes. Use `assets/js/data/landing-content.js` for feature pages.
+
+Run the build commands above after edits. Include regenerated HTML under `docs/`, `features/`, `releases/` and the repository root in a branch-based deployment. Keep the product domain in `CNAME` aligned with `links.official`. Check canonical URLs, the sitemap directive in `robots.txt` and a nested article URL served over HTTP. The standalone `reference.html` entry remains available with `noindex,follow`.
+
+```powershell
+node tests/validate-theme.mjs
+node --test
+node tools/prepare-pages.mjs .
+```
+
+The public artifact goes to `_site/`. Review it before publishing.

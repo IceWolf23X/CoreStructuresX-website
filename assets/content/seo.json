@@ -3,13 +3,14 @@
   "pages": [
     {
       "path": "",
-      "title": "{{product}} | Modular structures for Paper",
-      "description": "{{description}}"
+      "title": "{{product}} | Modular structures for Minecraft Paper",
+      "description": "Build modular structures on Paper with WorldEdit or FAWE schematics. Learn to write packs, validate connectors and recover saved instances."
     },
     {
       "path": "reference.html",
       "title": "{{product}} — Full reference",
-      "description": "Complete {{product}} configuration, command, permission and setup reference."
+      "description": "Complete {{product}} configuration, command, permission and setup reference.",
+      "index": false
     },
     {
       "path": "privacy.html"

@@ -39,8 +39,8 @@
 
 - `tools/build-docs-bundle.mjs` — Validates article ids/body paths and generates the offline article bundle.
 - `assets/js/generated/docs-bodies.js` — Generated offline documentation bundle; do not edit directly.
-- `tools/build-releases.mjs`, `release-lib.mjs` — Optional public website release snapshot generation.
-- `assets/js/generated/releases.js` — Generated public release snapshot; an empty catalog is valid.
+- `tools/build-releases.mjs`, `release-lib.mjs` — Modrinth version snapshot generation.
+- `assets/js/generated/releases.js` — Last valid Modrinth version catalog.
 - `tools/prepare-pages.mjs` — Coordinated static Pages preparation.
 
 ## Maintainer documentation
@@ -72,7 +72,7 @@ Build outputs, caches, archives, screenshots and binary plugin/schematic payload
 ## Privacy notice and crawl discovery
 
 - `assets/content/privacy.json` — Editable English website notice, confirmed controller/contact, providers, retention criteria and rights; separate from the plugin documentation catalog.
-- `assets/content/seo.json` — Canonical maintained page inventory: home, full reference and privacy; excludes hash routes and compatibility redirects.
+- `assets/content/seo.json` — Root metadata for home, full reference and privacy. The full reference is excluded from indexing.
 - `assets/js/data/ui-text.js` — Shared `legal` destination/label used by landing, wiki, Releases and full-reference navigation.
 - `privacy.html`, `tools/build-privacy-page.mjs` — Generated static notice readable without JavaScript; uses public site identity/storage settings. `--check` validates freshness.
 - `assets/css/legal.css`, `assets/js/core/legal-page.js` — Scoped legal layout and existing theme preference; no additional network or storage services.
@@ -85,3 +85,6 @@ Build outputs, caches, archives, screenshots and binary plugin/schematic payload
 - `tools/build-page-meta.mjs` — Generates static product-specific home/reference title, description and canonical from `assets/content/seo.json` templates and site identity; preserves application shells and supports read-only freshness validation. Pages preflight/workflow include this contract.
 
 - `assets/js/app.js` — Restores the generated homepage title when returning from wiki or Releases, keeping authored initial and rendered metadata consistent.
+
+- `tools/public-pages.mjs` generates public directory indexes and structured metadata from the documentation, feature and release catalogs.
+- `tests/public-pages.test.mjs` checks canonical URLs, sitemap coverage, assets, internal links and fragments.

@@ -40,7 +40,7 @@ window.COREX_DOCS = {
   articles: [
     {
       id: 'overview/introduction', group: 'overview', title: 'Introduction',
-      description: 'What CoreStructuresX does and the source-verified scope of version 2026.1.1.', icon: 'box',
+      description: 'Use WorldEdit or FAWE schematics to assemble modular structures on Paper. Learn how marker signs and saved instances work.', icon: 'box',
       bodyFile: 'assets/content/docs/overview/introduction.html'
     },
     {
@@ -80,7 +80,7 @@ window.COREX_DOCS = {
     },
     {
       id: 'instructions/quick-install-patterns', group: 'getting-started', title: 'Install and first test',
-      description: 'Install the Paper runtime, validate a pack and start a controlled instance.', icon: 'server',
+      description: 'Install WorldEdit or FAWE, validate the bundled test pack and start your first CoreStructuresX instance on Paper.', icon: 'server',
       bodyFile: 'assets/content/docs/instructions/quick-install-patterns.html'
     },
     {
@@ -95,7 +95,7 @@ window.COREX_DOCS = {
     },
     {
       id: 'guides/pack-authoring', group: 'guides', title: 'Complete pack authoring guide',
-      description: 'Plan, author, configure and test a modular schematic graph.', icon: 'layers',
+      description: 'Design a modular structure pack with WorldEdit schematics, connector signs, weighted groups and commands.', icon: 'layers',
       bodyFile: 'assets/content/docs/guides/pack-authoring.html'
     },
     {
@@ -150,7 +150,7 @@ window.COREX_DOCS = {
     },
     {
       id: 'reference/command-reference', group: 'reference', title: 'Command reference',
-      description: 'Exact command grammar, sender rules and lifecycle effects.', icon: 'terminal',
+      description: 'Use /csx to validate packs, inspect running structures and pause or recover a CoreStructuresX instance.', icon: 'terminal',
       bodyFile: 'assets/content/docs/reference/command-reference.html'
     },
     {

@@ -1,6 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://wiki-corestructuresx.icewolf23x.dev/</loc></url>
-  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/reference.html</loc></url>
   <url><loc>https://wiki-corestructuresx.icewolf23x.dev/privacy.html</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/overview/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/instructions/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/overview/introduction/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/overview/capabilities/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/overview/safety-model/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/overview/authoring-model/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/overview/runtime-state/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/overview/current-boundaries/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/instructions/before-you-configure/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/instructions/layout-overview/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/instructions/quick-install-patterns/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/instructions/reload-vs-restart/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/instructions/marker-signs/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/guides/pack-authoring/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/guides/validation-workflow/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/guides/troubleshooting/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/paper/config-yml/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/paper/example-pack-yml/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/paper/example-structure-yml/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/paper/example-groups-yml/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/paper/example-commands-yml/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/runtime/instance-persistence/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/runtime/backup-and-recovery/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/reference/command-reference/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/reference/permission-reference/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/reference/production-checklist/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/docs/reference/documentation-scope/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/features/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/features/schematic-packs/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/features/marker-signs/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/features/placement-checks/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/features/instance-recovery/</loc></url>
+  <url><loc>https://wiki-corestructuresx.icewolf23x.dev/releases/</loc></url>
 </urlset>

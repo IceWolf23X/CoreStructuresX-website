@@ -14,25 +14,19 @@ window.COREX_SITE = {
   },
 
   links: {
-    download: 'https://modrinth.com/plugin/corestructuresx',
+    download: '#/releases',
     modrinth: 'https://modrinth.com/plugin/corestructuresx',
     github: 'https://github.com/IceWolf23X/CoreStructuresX-issues',
     issues: 'https://github.com/IceWolf23X/CoreStructuresX-issues/issues',
     official: 'https://wiki-corestructuresx.icewolf23x.dev/'
   },
 
-  /* Optional public website releases. The primary download remains Modrinth. */
+  // The public project ID scopes the API and browser cache.
   releases: {
-    provider: 'github',
-    owner: 'IceWolf23X',
-    repository: 'CoreStructuresX-website',
+    project: 'g5saxf42',
+    slug: 'corestructuresx',
     cacheMinutes: 15,
-    requestTimeoutMs: 10000,
-    maxPages: 10,
-    assetNames: {
-      paper: ['CoreStructuresX-*.jar', 'corestructuresx-*.jar'],
-      velocity: []
-    }
+    requestTimeoutMs: 10000
   },
 
   assets: {

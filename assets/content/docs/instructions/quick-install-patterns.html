@@ -1,8 +1,9 @@
 <h2 id="paper-server">Paper server</h2>
+<p>Check <a href="#/releases">Modrinth versions and release notes</a> before installation. This guide describes the 2026.1.1 source. If you use the <a href="https://modrinth.com/plugin/corestructuresx/version/8NqdLcOz">2026.1.0 alpha</a>, confirm its supported features and test on a backup world first.</p>
 <ol>
 <li>Stop Paper.</li>
 <li>Install WorldEdit or FastAsyncWorldEdit.</li>
-<li>Place <code>CoreStructuresX-2026.1.1.jar</code> in <code>plugins/</code>.</li>
+<li>Place the downloaded CoreStructuresX JAR in <code>plugins/</code>.</li>
 <li>Start Paper once.</li>
 <li>Confirm <code>plugins/CoreStructuresX/config.yml</code> and <code>packs/csx_test_pack/</code> were created.</li>
 </ol>
@@ -19,4 +20,9 @@
 <pre tabindex="0"><code>/csx start csx_test_pack world 100 64 100 SOUTH</code></pre>
 <h2 id="restart-test">Restart test</h2>
 <p>After a controlled placement, stop Paper normally and start it again. Confirm the instance loads, connectors and triggers remain present, and any trusted interrupted job resumes only when its recorded pack, schematic, recipe, transform and operation counts still match.</p>
-<hr>
+<h2 id="related-guides">Related guides</h2>
+<ul>
+<li><a href="#/docs/guides/validation-workflow">Resolve pack validation errors</a></li>
+<li><a href="#/docs/guides/pack-authoring">Create a custom structure pack</a></li>
+<li><a href="#/docs/runtime/backup-and-recovery">Back up instances before testing changes</a></li>
+</ul>
